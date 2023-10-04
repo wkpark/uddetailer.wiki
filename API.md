@@ -38,7 +38,7 @@ array style args (version dependent)
   "prompt": "masterpiece, 1girl, <lora:march7th:1>",
   "sampler_name": "Euler",
   "alwayson_scripts": {
-    "Detection Detailer": {
+    "Mu Detection Detailer": {
       "args": [
         true, # enable
         false, # prompt edit
