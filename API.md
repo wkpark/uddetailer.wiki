@@ -1,5 +1,37 @@
 ## API for newest μ Detection Detailer
 
+dictionary style API args (version independent method)
+~~~json
+    'alwayson_scripts': {
+        "Mu Detection Detailer": {
+            "args": [
+                {
+                "enabled": True,
+                "prompt edit": False,
+                "prompt edit 2": False,
+                "model a": "bbox/mmdet_anime-face_yolov3.pth [51e1af4a]",
+                "classes a": "None",
+                "conf a": 30, "dilation": 4,
+                "offset x a": 0, "offset y a": 0,
+                "prompt": "", "negative prompt": "",
+                "preprocess b": False, "bitwise": "None",
+                "model b":"",
+                "classes b": "None",
+                "conf b": 30, "dilation b": 4,
+                "offset x b": 0, "offset y b": 0,
+                "prompt b": "", "negative prompt b": "",
+                "mask blur": 4, "denoise strength": 0.4,
+                "inpaint full": True, "inpaint full padding": 32,
+                "CFG scale": 0, "steps": 0, "noise multiplier":0.0,
+                "sampler": "None", "checkpoint": "None", "VAE":"None", "CLIP skip": 0,
+                }
+            ]
+        }
+    }
+~~~
+
+array style args (version dependent)
+
 ⚠️ Currently, API is not fixed yet.
 ~~~json
 {
