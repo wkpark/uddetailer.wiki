@@ -12,5 +12,5 @@ Welcome to the μ Detection Detailer wiki
 ### Inpainting helper
 Inpainting helper helps you to test your settings quickly.
 - drop or open your generated image. It automatically reads prompt and webui settings from the image and applies the current detailer's settings to generate an inpainting result.
-- or automatically read the first image of the current gallery and generate an inpainting image.
+- or automatically read the selected image of the current gallery and generate an inpainting image.
 ![image](https://github.com/wkpark/muddetailer/assets/232347/ed1844ba-96c8-4aa8-ac10-d1e375473d3e)
