@@ -2,12 +2,13 @@ Welcome to the μ Detection Detailer wiki
 
 ## Screen shots
 ### Main controls
-![image](https://github.com/wkpark/muddetailer/assets/232347/2a6b69d4-34ed-486b-bd90-b109397b1f38)
+![image](https://github.com/wkpark/uddetailer/assets/232347/7f297cc3-4379-43d0-a74e-91183a78f42c)
 
-### Advanced options
-![image](https://github.com/wkpark/muddetailer/assets/232347/a88d303a-c747-4c27-afa2-34192f734240)
+### Advanced Inpainting options
+![image](https://github.com/wkpark/uddetailer/assets/232347/1de41641-8289-4061-9109-4bdada36b295)
 - you can change `sampler`, `sampling steps`, `denoise strength`, `CFG scale`, `CLIP skip`, `checkpoint`, and `VAE`
 - these global advanced options are applied to each selected model and inpainting step.
+- inpainting options could be override by "Override inpainting options" under the model_a, model_b
 
 ### Inpainting helper
 Inpainting helper helps you to test your settings quickly.
