@@ -1,6 +1,10 @@
 Welcome to the μ Detection Detailer wiki
 
 ## Screen shots
+### Live preview with sd-webui
+
+https://github.com/wkpark/uddetailer/assets/232347/35fbd7ca-ecaa-4685-859e-b1eadac1a626
+
 ### Main controls
 ![image](https://github.com/wkpark/uddetailer/assets/232347/7f297cc3-4379-43d0-a74e-91183a78f42c)
 
