@@ -15,9 +15,10 @@ All required packages are automatically installed. However, in some cases, the c
  3. install `mmcv==2.1.0` or `mmcv=2.0.0` using `mim` (to use `mmcv==2.1.0` you have to patch `mmyolo/__init__.py` manually.)
     - `mim install mmcv==2.1.0`, 
 
-## use mmdet with torch 2.2.0
+## use mmdet with torch 2.2.0+cu121
 in this case, `mim install mmcv` or `mim install mmdet` will try to compile it from source but failed.
 
+ 0. you need to prepare CUDA 12.1.x on your system.
  1. `pip install mmdet`
  2. `pip install mmcv==2.1.0 -f https://download.openmmlab.com/mmcv/dist/cu121/torch2.1/index.html`
  3. `pip install mmyolo`
